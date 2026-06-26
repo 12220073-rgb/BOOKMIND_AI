@@ -1,0 +1,45 @@
+.pageTransitionShell {
+  width: 100%;
+  min-height: 60vh;
+  will-change: transform, opacity;
+}
+
+.pageTransitionShell--forward {
+  animation: pageSlideInForward 0.45s ease;
+}
+
+.pageTransitionShell--backward {
+  animation: pageSlideInBackward 0.45s ease;
+}
+
+@keyframes pageSlideInForward {
+  from {
+    opacity: 0;
+    transform: translateX(32px);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes pageSlideInBackward {
+  from {
+    opacity: 0;
+    transform: translateX(-32px);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+    filter: blur(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .pageTransitionShell {
+    touch-action: pan-y;
+  }
+}

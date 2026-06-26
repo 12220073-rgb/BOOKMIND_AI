@@ -1,0 +1,397 @@
+.bookmindFooter {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(42, 214, 201, 0.12),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at top right,
+      rgba(0, 224, 255, 0.08),
+      transparent 28%
+    ),
+    linear-gradient(180deg, #062d38 0%, #041f27 100%);
+  color: #eef8f7;
+  padding: 72px 0 28px;
+  border-top: 1px solid rgba(68, 215, 208, 0.18);
+  margin-top: 80px;
+}
+
+.bookmindFooter::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(42, 214, 201, 0.04) 50%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+.bookmindFooter__inner {
+  width: min(1200px, calc(100% - 48px));
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.bookmindFooter__top {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 48px;
+  align-items: start;
+  margin-bottom: 36px;
+}
+
+.bookmindFooter__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(19, 71, 85, 0.78);
+  border: 1px solid rgba(60, 196, 191, 0.22);
+  color: #43ddd2;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+  backdrop-filter: blur(10px);
+}
+
+.bookmindFooter__logo {
+  margin: 0 0 14px;
+  font-size: 2rem;
+  line-height: 1.1;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.03em;
+}
+
+.bookmindFooter__description {
+  margin: 0;
+  max-width: 580px;
+  color: rgba(231, 246, 245, 0.82);
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.bookmindFooter__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.bookmindFooter__stat {
+  min-width: 160px;
+  padding: 16px 18px;
+  border-radius: 20px;
+  background: rgba(10, 57, 69, 0.72);
+  border: 1px solid rgba(71, 214, 207, 0.14);
+  backdrop-filter: blur(14px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+.bookmindFooter__stat strong {
+  display: block;
+  color: #ffffff;
+  font-size: 0.98rem;
+  margin-bottom: 6px;
+}
+
+.bookmindFooter__stat span {
+  color: rgba(220, 241, 240, 0.68);
+  font-size: 0.9rem;
+}
+
+.bookmindFooter__columns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.bookmindFooter__column h3,
+.bookmindFooter__cta h3 {
+  margin: 0 0 16px;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.bookmindFooter__linksList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bookmindFooter__linksList a,
+.bookmindFooter__bottomLinks a,
+.bookmindFooter__email {
+  color: rgba(225, 244, 243, 0.78);
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.bookmindFooter__linksList a:hover,
+.bookmindFooter__bottomLinks a:hover,
+.bookmindFooter__email:hover {
+  color: #43ddd2;
+}
+
+.bookmindFooter__contact p {
+  margin: 0 0 14px;
+  color: rgba(225, 244, 243, 0.76);
+  line-height: 1.75;
+}
+
+.bookmindFooter__cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin: 8px 0 34px;
+  padding: 24px 28px;
+  border-radius: 24px;
+  background: linear-gradient(
+    135deg,
+    rgba(15, 78, 92, 0.95),
+    rgba(9, 58, 70, 0.88)
+  );
+  border: 1px solid rgba(72, 210, 205, 0.18);
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+.bookmindFooter__cta p {
+  margin: 0;
+  color: rgba(228, 245, 244, 0.75);
+  line-height: 1.7;
+}
+
+.bookmindFooter__ctaButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  text-decoration: none;
+  background: #43ddd2;
+  color: #042a33;
+  font-weight: 800;
+  padding: 14px 22px;
+  border-radius: 16px;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+  box-shadow: 0 10px 25px rgba(67, 221, 210, 0.18);
+}
+
+.bookmindFooter__ctaButton:hover {
+  transform: translateY(-2px);
+  background: #5ce7dd;
+}
+
+.bookmindFooter__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(67, 221, 210, 0.12);
+}
+
+.bookmindFooter__copyright {
+  margin: 0;
+  color: rgba(213, 235, 234, 0.58);
+  font-size: 0.92rem;
+}
+
+.bookmindFooter__bottomLinks {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.bookmindFooter__socials {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bookmindFooter__social {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  text-decoration: none;
+  color: #dff8f6;
+  background: rgba(12, 62, 74, 0.88);
+  border: 1px solid rgba(67, 221, 210, 0.14);
+  transition: all 0.25s ease;
+}
+
+.bookmindFooter__social:hover {
+  background: rgba(67, 221, 210, 0.14);
+  color: #43ddd2;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 1024px) {
+  .bookmindFooter__top {
+    grid-template-columns: 1fr;
+  }
+
+  .bookmindFooter__columns {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bookmindFooter__cta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .bookmindFooter__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .bookmindFooter {
+    padding: 56px 0 24px;
+    margin-top: 56px;
+  }
+
+  .bookmindFooter__inner {
+    width: min(100% - 24px, 1200px);
+  }
+
+  .bookmindFooter__logo {
+    font-size: 1.7rem;
+  }
+
+  .bookmindFooter__columns {
+    grid-template-columns: 1fr;
+  }
+
+  .bookmindFooter__stats {
+    flex-direction: column;
+  }
+
+  .bookmindFooter__bottomLinks {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
+
+/* =========================
+   LIGHT MODE (FOOTER)
+   ========================= */
+
+body[data-theme="light"] .bookmindFooter {
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(42, 214, 201, 0.08),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at top right,
+      rgba(0, 224, 255, 0.05),
+      transparent 28%
+    ),
+    linear-gradient(180deg, #f7fafb 0%, #edf3f5 100%);
+  color: #062b36;
+  border-top: 1px solid rgba(6, 43, 54, 0.08);
+}
+
+body[data-theme="light"] .bookmindFooter__badge {
+  background: rgba(51, 209, 198, 0.12);
+  border: 1px solid rgba(51, 209, 198, 0.18);
+  color: #0a6c65;
+}
+
+body[data-theme="light"] .bookmindFooter__logo,
+body[data-theme="light"] .bookmindFooter__column h3,
+body[data-theme="light"] .bookmindFooter__cta h3 {
+  color: #062b36;
+}
+
+body[data-theme="light"] .bookmindFooter__description,
+body[data-theme="light"] .bookmindFooter__contact p,
+body[data-theme="light"] .bookmindFooter__cta p,
+body[data-theme="light"] .bookmindFooter__copyright,
+body[data-theme="light"] .bookmindFooter__linksList a,
+body[data-theme="light"] .bookmindFooter__bottomLinks a,
+body[data-theme="light"] .bookmindFooter__email {
+  color: rgba(6, 43, 54, 0.76);
+}
+
+body[data-theme="light"] .bookmindFooter__stat {
+  background: #ffffff;
+  border: 1px solid rgba(6, 43, 54, 0.08);
+  box-shadow: 0 10px 24px rgba(6, 43, 54, 0.06);
+}
+
+body[data-theme="light"] .bookmindFooter__stat strong {
+  color: #062b36;
+}
+
+body[data-theme="light"] .bookmindFooter__stat span {
+  color: #5c737c;
+}
+
+body[data-theme="light"] .bookmindFooter__cta {
+  background: linear-gradient(135deg, #ffffff, #f1f4f6);
+  border: 1px solid rgba(6, 43, 54, 0.08);
+  box-shadow: 0 10px 30px rgba(6, 43, 54, 0.08);
+}
+
+body[data-theme="light"] .bookmindFooter__ctaButton {
+  background: #33d1c6;
+  color: #062b36;
+}
+
+body[data-theme="light"] .bookmindFooter__bottom {
+  border-top: 1px solid rgba(6, 43, 54, 0.08);
+}
+
+body[data-theme="light"] .bookmindFooter__social {
+  background: #ffffff;
+  color: #062b36;
+  border: 1px solid rgba(6, 43, 54, 0.08);
+}
+
+body[data-theme="light"] .bookmindFooter__social:hover {
+  background: rgba(51, 209, 198, 0.12);
+  color: #0a6c65;
+}
+
+/* =========================
+   DARK MODE (FOOTER)
+   ========================= */
+
+body[data-theme="dark"] .bookmindFooter {
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(42, 214, 201, 0.12),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at top right,
+      rgba(0, 224, 255, 0.08),
+      transparent 28%
+    ),
+    linear-gradient(180deg, #062d38 0%, #041f27 100%);
+  color: #eef8f7;
+  border-top: 1px solid rgba(68, 215, 208, 0.18);
+}
